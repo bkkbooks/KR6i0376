@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0376/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0376/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說報恩奉盆經
+  identifiers:
+    krp: KR6i0376
+    cbeta: T16n0686
+    cbeta_old_id: T16n0686
+    authorityid: CA0000277
+    json_key: T0686
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T16/T16n0686.xml
+    old_id: T16n0686
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0376_000-T.yaml, hash: 'sha256:640b464e60a46ea45a561065f0906ff1bc485d210a40abb37386bff052e23020'}
+  - {seq: 1, filename: KR6i0376_001-T.yaml, hash: 'sha256:2ec8e2b61e3d2f2b180269fab94ba89083ae2f104a6d4da5dbdb634402d3e178'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0376_000-T.markers.yaml, hash: 'sha256:5a3201a99e82b138c8144d5e45676b8c97b8f01e87c60f1d624c5200ab287b57'}
+  - {seq: 1, role: markers, filename: assets/KR6i0376_001-T.markers.yaml, hash: 'sha256:c7096a69f74cd38fe3ad49d052837d2b05227c81ae6d2a3f258ab6c468cba930'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0376_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 333
+  label: 佛說報恩奉盆經亦云報像功德經
+  type: juan
+  level: 1
+hash: sha256:4d42414b9b0e51cc30031b80f32dc704531abe533f8e7123b5225492d7813206
