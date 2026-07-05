@@ -15,17 +15,28 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 宋, label: 宋, source_xml_id: wit3}
-- {short: 宮, label: 宮, source_xml_id: wit4}
-- {short: 元, label: 元, source_xml_id: wit5}
-- {short: 明, label: 明, source_xml_id: wit6}
-- {short: 大, label: 大, source_xml_id: wit.orig}
+- short: 宋
+  label: 宋
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 元
+  label: 元
+  source_xml_id: wit5
+- short: 明
+  label: 明
+  source_xml_id: wit6
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
 assets:
   parts:
   - {seq: 0, filename: KR6i0376_000.yaml, hash: 'sha256:640b464e60a46ea45a561065f0906ff1bc485d210a40abb37386bff052e23020'}
-  - {seq: 1, filename: KR6i0376_001.yaml, hash: 'sha256:577677ed0b3f68a55257c7ada13e3ccc7d48c46c3959ed8cfdc300b6008f7502'}
+  - {seq: 1, filename: KR6i0376_001.yaml, hash: 'sha256:2ec8e2b61e3d2f2b180269fab94ba89083ae2f104a6d4da5dbdb634402d3e178'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0376_001.markers.yaml, hash: 'sha256:d16815cc000b5ab9f62e9faaa12c4112c971b47dda75410313e846cbd4d275bf'}
+  - {seq: 0, role: markers, filename: assets/KR6i0376_000.markers.yaml, hash: 'sha256:2f7a9ad902eb833530b3961b8aaa11ab494f7b0f85a1056950e3002acba64cd2'}
+  - {seq: 1, role: markers, filename: assets/KR6i0376_001.markers.yaml, hash: 'sha256:89c0a0e9e8ac2c37ef789592cf734a5020271c908f78703bd9a2b3633ed42a5a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,7 +48,4 @@ table_of_contents:
   label: 佛說報恩奉盆經亦云報像功德經
   type: juan
   level: 1
-hash: sha256:9340b26d9e050989e3a617ba6621e32f4e905b308f08e3d12d9d07cb86c7bcaf
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e308180617525fecfd0f2be1b3294d101b8f5a81a558753ccf0866b47f956475
